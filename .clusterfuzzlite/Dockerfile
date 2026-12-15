@@ -1,5 +1,5 @@
 # ClusterFuzzLite build image for GlyphGuard's Atheris fuzz targets (see tests/fuzz/).
-FROM gcr.io/oss-fuzz-base/base-builder-python@sha256:21f6fab17ace4dc76e1c56de91ee95d3d03da021df94b41056ba036f6c6f55e9
+FROM gcr.io/oss-fuzz-base/base-builder-python@sha256:519fa5a987e08af36052cb26ca80a0e6005b95b8c36acccf858b68a00b24bbd9
 COPY . $SRC/glyphguard
 WORKDIR $SRC/glyphguard
 COPY .clusterfuzzlite/build.sh $SRC/
